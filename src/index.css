@@ -1,0 +1,148 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to right, #667eea, #764ba2);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* App Title */
+.app {
+  text-align: center;
+  padding: 30px;
+}
+
+.app h1 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Pricing Section */
+.pricing h2 {
+  color: white;
+  margin-bottom: 20px;
+}
+
+/* Plan Container */
+.plan-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* Card Design */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 230px;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* Plan Name */
+.card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Price */
+.card h2 {
+  color: #667eea;
+  margin-bottom: 15px;
+}
+
+/* Features */
+.card ul {
+  list-style: none;
+  margin-bottom: 15px;
+}
+
+.card ul li {
+  padding: 5px 0;
+  font-size: 14px;
+}
+
+/* Button */
+.card button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #667eea;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #5a67d8;
+}
+
+/* Dashboard */
+.dashboard {
+  margin-top: 40px;
+}
+
+/* Active Plan Card */
+.active-card {
+  background: white;
+  padding: 30px;
+  width: 280px;
+  margin: auto;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Active Title */
+.active-card h3 {
+  color: #555;
+}
+
+.active-card h2 {
+  color: #28a745;
+  margin: 10px 0;
+}
+
+/* Button */
+.active-card button {
+  margin-top: 15px;
+  padding: 10px;
+  border: none;
+  background: #ff4d4d;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.active-card button:hover {
+  background: #e60000;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
